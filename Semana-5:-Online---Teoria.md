@@ -21,3 +21,4 @@ Por fim eles também explicaram em que situações esse algoritmo seria utilizad
 
 Referência: Held, R. T., Cooper, E. A., O’Brien, J. F., and Banks, M. S. 2010. Using blur to affect perceived distance and size. ACM Trans. Graph. 29, 2, Article 19 (March
 2010), 16 pages. DOI = 10.1145/1731047.1731057 http://doi.acm.org/10.1145/1731047.1731057
+

@@ -1,6 +1,4 @@
-# Exercícios de computação visual
-
-## Semana 5: Online - Teoria
+# Semana 5: Online - Teoria
 
 ### Usando Blur para afetar a percepção de distância e tamanho
 

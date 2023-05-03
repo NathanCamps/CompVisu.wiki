@@ -11,6 +11,7 @@ Microsoft DirectX graphics incluem um conjunto de APIs que ajudam o usuário a c
 ### Exemplo de código simples do Direct3D (Biblioteca do DirectX)
 
 // include the basic windows header files and the Direct3D header file
+```
 #include <windows.h>
 #include <windowsx.h>
 #include <d3d9.h>
@@ -29,9 +30,11 @@ void cleanD3D(void);    // closes Direct3D and releases memory
 
 // the WindowProc function prototype
 LRESULT CALLBACK WindowProc(HWND hWnd, UINT message, WPARAM wParam, LPARAM lParam);
+```
 
 ### Exemplo de código com shaders
 
+```
 struct PixelShaderInput{
    float4 position : SV_POSITION;
    float3 outVec : POSITION0;
@@ -49,7 +52,7 @@ float4 main(PixelShaderInput input) : SV_TARGET{
    float4 finalColor = diffuse + specular;
    return finalColor;
 }
-
+```
 ### Exemplos de aplicações
 
 O DirectX é bastante utilizado em jogos para criar efeitos de iluminação bem realistas. Um exemplo atual é a utilização dele para o ray tracing, tecnologia essa que vem forte no mercado para a melhora da iluminação em jogos e animações.
@@ -64,6 +67,7 @@ Vulkan é uma API de computação e gráficos 3D multiplataforma e de baixo over
 
 ### Exemplo de código simples
 
+```
 #include <vulkan/vulkan.h>
 
 #include <iostream>
@@ -104,7 +108,7 @@ int main() {
 
     return EXIT_SUCCESS;
 }
-
+```
 ### Exemplo de código com shaders
 
 

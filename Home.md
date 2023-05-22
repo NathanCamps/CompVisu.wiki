@@ -1,1 +1,1 @@
-Welcome to the CompVisu wiki!
+#Exercícios de computação visual

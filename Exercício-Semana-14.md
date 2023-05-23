@@ -15,7 +15,8 @@ v.w = a.w*b.w;
 
 No caso da função mul(tex1, tex2) ela multiplica matrizes e vetores com overflow de até 16 componentes, podendo também multiplicar as matrizes e vetores de tamanhos diferentes, podendo assim gerar uma nova matriz com um novo tamanho.
 
-```float4x3 World;
+```
+float4x3 World;
 
 float4 main(float4 pos : SV_POSITION) : SV_POSITION
 {
@@ -24,5 +25,6 @@ float4 main(float4 pos : SV_POSITION) : SV_POSITION
     val.w = 0;
 
     return val;
-}   ```
+}  
+```
 

@@ -18,9 +18,10 @@ Este é um aplicativo excelente para utilizar no dia a dia, quando você encontr
 
 O Hotpot é um aplicativo da web gratuito que possui várias ótimas opções de edição de fotos. O conjunto inclui uma variedade de ferramentas de edição inteligentes, como colorir fotos em preto e branco, restaurar fotos arranhadas, remover fundo da foto e desfoque automático de rosto.
 
-Este aplicativo é muito interessante, pois ela usa uma IA que ajusta algumas falhas nas imagens, remover o fundo da imagem, o que também é possível de realizar com aplicações manuais, mas ela pode fazer algo que me intrigou que é colorir uma foto em preto em branco. Imagino que qualquer profissional da área consiga realizar tal procedimento, mas demoraria muito para ser finalizado e exigiria muito esforço da pessoa, porém um aplicativo realizar isso em segundos é algo realmente impresisonante.
+Este aplicativo é muito interessante, pois ela usa uma IA que ajusta algumas falhas nas imagens, remover o fundo da imagem, o que também é possível de realizar com aplicações manuais, mas ela pode fazer algo que me intrigou que é colorir uma foto em preto em branco. Imagino que qualquer profissional da área consiga realizar tal procedimento, mas demoraria muito para ser finalizado e exigiria muito esforço da pessoa, porém um aplicativo realizar isso em segundos é algo realmente impresionante.
 
-**Referências:** 
+**Referências:**
+
 https://all3dp.com/pt/1/software-animacao-3d-2d-stopmotion/#blender
 https://oampliadordeideias.com.br/apps-reconhecer-imagens-objetos/
 https://www.dz-techs.com/pt/ai-photo-editors-transform-pictures-without-knowing-image-editing

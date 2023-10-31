@@ -112,13 +112,19 @@ int main() {
 ### Exemplo de código com shaders
 ```
 VkShaderModule createShaderModule(const std::vector<char>& code) {
-
+  
 }
 
-VkShaderModuleCreateInfo createInfo{};
-createInfo.sType = VK_STRUCTURE_TYPE_SHADER_MODULE_CREATE_INFO;
-createInfo.codeSize = code.size();
-createInfo.pCode = reinterpret_cast<const uint32_t*>(code.data());
+void createGraphicsPipeline() {
+    auto vertShaderCode = readFile("shaders/vert.spv");
+    auto fragShaderCode = readFile("shaders/frag.spv");
+
+    VkShaderModule vertShaderModule = createShaderModule(vertShaderCode);
+    VkShaderModule fragShaderModule = createShaderModule(fragShaderCode);
+  ...
+    vkDestroyShaderModule(device, fragShaderModule, nullptr);
+    vkDestroyShaderModule(device, vertShaderModule, nullptr);
+}
 ```
 
 

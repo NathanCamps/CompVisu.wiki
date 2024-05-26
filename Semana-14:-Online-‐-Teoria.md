@@ -18,6 +18,10 @@ Contornos escuros são desenhados ao redor dos objetos para definir melhor as bo
 
 A iluminação em toon shading não é gradual. Em vez disso, as sombras são aplicadas de forma abrupta, criando um contraste claro entre as áreas iluminadas e sombreadas. Isso é conseguido através de técnicas de shading que usam limites definidos, como a função de passo (step function) para determinar a sombra.
 
+![](https://imgur.com/QdG6s2U.png)
+
+![](https://i.imgur.com/oxfiYGm.jpg)
+
 ## Processo Geral de Implementação
 
 **Cálculo das Normais:**
@@ -73,6 +77,8 @@ Os três métodos são implementados e executados em GPUs (Unidades de Processam
 **Gouraud Shading:** Menos computacionalmente intensivo que Phong Shading, pois a iluminação é calculada apenas nos vértices.
 
 **Phong Shading:** Mais intensivo computacionalmente, pois a iluminação é calculada em cada pixel, exigindo mais processamento, mas resultando em melhor qualidade visual.
+
+![](https://i.imgur.com/6d3KyCV.jpg)
 
 **Conclusão:**
 Cel shading, Gouraud shading e Phong shading são técnicas distintas de renderização que atendem a diferentes necessidades visuais e computacionais. Enquanto cel shading é utilizado para um estilo artístico estilizado, Gouraud e Phong shading buscam realismo com diferentes níveis de detalhamento e suavidade na iluminação. A escolha entre essas técnicas depende dos requisitos específicos de visualização e desempenho do projeto em questão.
